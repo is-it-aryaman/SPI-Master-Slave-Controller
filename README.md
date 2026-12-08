@@ -6,7 +6,7 @@ RTL design, architecture, and functional verification of a full-duplex **Serial 
 
 ## Simulation Waveform
 
-![SPI Full-Duplex Simulation Waveform](spi_waveform_2.png)
+![SPI Full-Duplex Simulation Waveform](spi_waveform.png)
 
 *Complete closed-loop simulation demonstrating full-duplex data exchange: Master transmits `8'hAA` (`10101010`) on `MOSI` while Slave concurrently returns `8'h55` (`01010101`) on `MISO`.*
 
@@ -42,8 +42,8 @@ RTL design, architecture, and functional verification of a full-duplex **Serial 
 | :--- | :--- |
 | `SPI Master-Slave Communication VERILOG RTL Design.v` | Synthesizable Verilog RTL source code for `spi_master` and `spi_slave` |
 | `SPI Master-Slave Communication VERILOG Testbench.v` | Top-level verification testbench with stimulus and VCD waveform dump |
-| `spi_waveform_2.png` | EPWave simulation screenshot showing verified full-duplex communication |
-| `PROJECT REPORT_ SPI Master-Slave Communication Controller_2.pdf` | Comprehensive engineering report covering theory, RTL design, debugging, and analysis |
+| `spi_waveform.png` | EPWave simulation screenshot showing verified full-duplex communication |
+| `PROJECT REPORT_ SPI Master-Slave Communication Controller.pdf` | Comprehensive engineering report covering theory, RTL design, debugging, and analysis |
 
 ---
 
